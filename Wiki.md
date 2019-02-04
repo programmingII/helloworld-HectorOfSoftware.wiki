@@ -40,11 +40,12 @@ UNIX:UNIX is an operating system which was first developed in the 1960s, and has
 [Referencia](http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html)\
 Internet and Web Difference:The internet is a globally connected network system that uses TCP/IP to transmit data via various types of media. The internet is a network of global exchanges – including private, public, business, academic and government networks – connected by guided, wireless and fiber-optic technologies. The terms internet and World Wide Web are often used interchangeably, but they are not exactly the same thing; the internet refers to the global communication system, including hardware and infrastructure, while the web is one of the services communicated over the internet. \
 [Referencia](https://www.techopedia.com/definition/2419/internet)\
-Web1,Web2,Web3:Web 1.0
-It is the “readable” phrase of the World Wide Web with flat data. In Web 1.0, there is only limited interaction between sites and web users. Web 1.0 is simply an information portal where users passively receive information without being given the opportunity to post reviews, comments, and feedback.
-Web 2.0
-It is the “writable” phrase of the World Wide Web with interactive data. Unlike Web 1.0, Web 2.0 facilitates interaction between web users and sites, so it allows users to interact more freely with each other.
-Web 3.0
+Web1,Web2,Web3:
+Web 1.0\
+It is the “readable” phrase of the World Wide Web with flat data. In Web 1.0, there is only limited interaction between sites and web users. Web 1.0 is simply an information portal where users passively receive information without being given the opportunity to post reviews, comments, and feedback.\
+Web 2.0\
+It is the “writable” phrase of the World Wide Web with interactive data. Unlike Web 1.0, Web 2.0 facilitates interaction between web users and sites, so it allows users to interact more freely with each other.\
+Web 3.0\
 It is the “executable” phrase of Word Wide Web with dynamic applications, interactive services, and “machine-to-machine” interaction. Web 3.0 is a semantic web which refers to the future. In Web 3.0, computers can interpret information like humans and intelligently generate and distribute useful content tailored to the needs of users. \
 [Referencia](https://wittycookie.wordpress.com/2012/06/04/what-are-the-major-differences-among-web-1-0-2-0-and-3-0/)\
 Abstraction:Abstraction is the act of representing essential features without including the background details or explanations. In the computer science and software engineering domain, the abstraction principle is used to reduce complexity and allow efficient design and implementation of complex software systems.\
@@ -58,4 +59,4 @@ Referencia: Requirements Engineering A good practice guide, Ramos Rowel and Kurt
 Big Data: Big data is data that contains greater variety arriving in increasing volumes and with ever-higher velocity.\
 [Referencia](https://www.oracle.com/big-data/guide/what-is-big-data.html)\
 Hadoop: The Apache Hadoop software library is a framework that allows for the distributed processing of large data sets across clusters of computers using simple programming models. It is designed to scale up from single servers to thousands of machines, each offering local computation and storage.\
-[Referencia](https://hadoop.apache.org/)\
+[Referencia](https://hadoop.apache.org/)
